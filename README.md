@@ -116,7 +116,9 @@
 ### Main Interface
 *Beautiful, modern popup with gradient design and smooth animations*
 
-<img width="1505" height="971" alt="Screenshot 2025-08-06 at 11 16 59 PM" src="https://github.com/user-attachments/assets/f3c88fc0-50ae-4c60-b28f-529ff461ba59" />
+<img width="2844" height="1942" alt="image" src="https://github.com/user-attachments/assets/71daf181-6372-4a80-a6e7-67134bb41df0" />
+
+<img width="2844" height="1942" alt="image" src="https://github.com/user-attachments/assets/9c773622-cf42-4551-b2c6-abab260ff912" />
 
 
 ### Newsletter Output
