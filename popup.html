@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tab to Newsletter</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <meta charset="UTF-8">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-icon">📰</div>
+      <h1>Tab Newsletter</h1>
+      <div class="header-subtitle">AI-powered tab summarization</div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Status Bar -->
+      <div class="status-bar" id="status-bar">
+        <span class="tab-count" id="tab-count">Ready to generate</span>
+      </div>
+
+      <!-- Newsletter Content -->
+      <div class="newsletter-container">
+        <div id="newsletter-content" class="newsletter-content">
+          <div class="welcome-message">
+            <div class="welcome-icon">✨</div>
+            <h3>Transform Your Tabs</h3>
+            <p>Click the button below to convert your open tabs into a beautifully formatted newsletter summary.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="action-buttons">
+        <button id="generate-btn" class="primary-btn">
+          <span class="btn-icon">🚀</span>
+          <span class="btn-text">Generate Newsletter</span>
+          <div class="btn-loading" id="btn-loading">
+            <div class="spinner"></div>
+          </div>
+        </button>
+        
+        <div class="secondary-actions" id="secondary-actions" style="display: none;">
+          <button id="copy-btn" class="secondary-btn" title="Copy to clipboard">
+            <span>📋</span> Copy
+          </button>
+          <button id="save-btn" class="secondary-btn" title="Save as file">
+            <span>💾</span> Save
+          </button>
+          <button id="new-btn" class="secondary-btn" title="Generate new">
+            <span>🔄</span> New
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <a href="#" id="options-link" class="footer-link">⚙️ Settings</a>
+      <span class="footer-divider">|</span>
+      <a href="https://aistudio.google.com/app/apikey" target="_blank" class="footer-link">🔑 Get API Key</a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
